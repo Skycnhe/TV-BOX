@@ -2672,7 +2672,7 @@
     {
       "name": "电视直播",
       "type": 0,
-      "url": "https://cdn.jsdelivr.net/gh/Skycnhe/TV-BOX@Hk001/tv-cctv.m3u",
+      "url": "https://cdn.jsdelivr.net/gh/Skycnhe/TV-BOX@Hk001/tv-live.m3u",
       "playerType": 1
     },
     {
