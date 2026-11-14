@@ -899,25 +899,3 @@ http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 http://38.75.136.137:98/gslb/dsdqpub/sjdl.m3u8?auth=testpub
 #EXTINF:-1 tvg-id="CCTV5Plus.cn@SD" tvg-logo="https://i.imgur.com/OK8mdJV.png" group-title="央视频道",CCTV-5+ (1080p)
 https://php.jdshipin.com/TVOD/iptv.php?id=cctv5p
-#EXTINF:-1 group-title="台湾成人",🔞 松視3台 [8.9M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
-#EXTINF:-1 group-title="台湾成人",🔞 彩虹E台 [10.0M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
-#EXTINF:-1 group-title="台湾成人",🔞 松視1台 [9.0M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
-#EXTINF:-1 group-title="台湾成人",🔞 松視2台 [8.2M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
-#EXTINF:-1 group-title="台湾成人",🔞 潘朵拉玩美台 [9.4M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
-#EXTINF:-1 group-title="台湾成人",🔞 香蕉台 [8.5M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
-#EXTINF:-1 group-title="台湾成人",🔞 驚艷成人電影台 [9.6M 1080P]
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
-#EXTINF:-1 group-title="台湾成人",🔞 驚艷成人電影台 (备用) [78.8M 1080P]
-http://ctrl.yunshipin.bbroot.com:8080/streams/ds7fcf8th2/gc/playlist.m3u8
-#EXTINF:-1 group-title="台湾成人",🔞 奥视 HD (2台) [1.2M 720P]
-http://125.227.210.55:1022/VideoInput/play.ts
-#EXTINF:-1 group-title="台湾成人",🔞 麻豆传媒映画 [1.4M 720P]
-http://125.227.210.55:1009/VideoInput/play.ts
-#EXTINF:-1 group-title="台湾成人",🔞 台湾成人台 HD [2.0M 720P]
-http://125.227.210.55:1023/VideoInput/play.ts
